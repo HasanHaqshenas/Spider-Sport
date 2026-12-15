@@ -31,25 +31,113 @@
         </header>
 
         <main>
+            <div class="breadcrumb">
+                <a href="index.html">خانه</a>
+                <span>/</span>
+                <a href="products.html">محصولات</a>
+                <span>/</span>
+                <span>توپ فوتبال</span>
+            </div>
+
             <section class="product-details">
+
                 <div class="product-image">
-                    <img src="images/football.jpg" alt="توپ فوتبال">
+                    <img src="./images/football.jpg" alt="توپ فوتبال">
                 </div>
 
                 <div class="product-info">
                     <h2>توپ فوتبال</h2>
                     <p class="price">۱,۵۰۰,۰۰۰ تومان</p>
 
+                    <p class="stock-status">وضعیت موجودی: موجود</p>
+
+                    <div class="product-option">
+                         <label for="ball-size">سایز توپ:</label>
+                        <select id="ball-size">
+                             <option value="4">سایز ۴</option>
+                            <option value="5" selected>سایز ۵</option>
+                        </select>
+                    </div> 
+                    
+                    <div class="product-quantity">
+                         <label for="quantity">تعداد:</label>
+                         <input
+                             type="number"
+                             id="quantity"
+                             name="quantity"
+                             min="1"
+                             max="10"
+                             value="1"
+    >
+                    </div>
+
                     <p class="description">
                     توپ فوتبال مناسب برای تمرین و مسابقات،
                     با کیفیت ساخت بالا و طراحی استاندارد.
                     </p>
 
-                    <button>افزودن به سبد خرید</button>
+                    <a href="cart.html" class="add-to-cart">
+                          افزودن به سبد خرید
+                    </a>
+                    
                     <a href="products.html" class="back-to-products">
                         بازگشت به محصولات
                     </a>
                 </div>
+                
+            </section>
+
+                            <div class="product-specifications">
+                    <h3>مشخصات محصول</h3>
+
+                    <table>
+                        <tr>
+                            <th>نوع محصول</th>
+                            <td>چرم مصنوعی</td>
+                        </tr>
+                        <tr>
+                            <th>سایز</th>
+                            <td>۵</td>
+                        </tr>
+                        <tr>
+                            <th>کاربرد</th>
+                            <td>تمرین و مسابقات</td>
+                        </tr>
+                        <tr>
+                            <th>رنگ</th>
+                            <td>سفید و آبی</td>
+                        </tr>
+                    </table>
+                </div>
+
+
+            <section class="similar-products">
+                <h2>محصولات مشابه</h2>
+
+                <div class="products-container">
+
+                    <div class="product-card">
+                        <img src="images/basketball.jpg" alt="توپ بسکتبال">
+                        <h3>توپ بسکتبال</h3>
+                        <p>۱,۲۰۰,۰۰۰ تومان</p>
+                        <a href="product.html">مشاهده محصول</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="images/shoes.jpg" alt="کفش ورزشی">
+                        <h3>کفش ورزشی</h3>
+                        <p>۲,۵۰۰,۰۰۰ تومان</p>
+                        <a href="product.html">مشاهده محصول</a>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="images/jersey.jpg" alt="لباس ورزشی">
+                        <h3>لباس ورزشی</h3>
+                        <p>۹۰۰,۰۰۰ تومان</p>
+                        <a href="product.html">مشاهده محصول</a>
+                    </div>
+
+                    </div>
             </section>
         </main>
 
