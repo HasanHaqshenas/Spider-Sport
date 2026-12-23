@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Spider-Sport | پیگیری سفارش</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <header>
+            <div class="container">
+                <div class="logo">
+                    <a href="index.html">Spider-Sport</a>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="index.html">صفحه اصلی</a></li>
+                        <li><a href="products.html">محصولات</a></li>
+                        <li><a href="orders.html">پیگیری سفارش ها</a></li>
+                        <li><a href="cart.html">سبد خرید</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="orders-page">
+
+                <div class="container">
+
+                    <h1>پیگیری سفارش ها</h1>
+                    <p>برای مشاهده وضعیت سفارش خود، اطلاعات زیر را وارد کنید.</p>
+
+                    <div class="tracking-box">
+                        <h2>رهگیری سفارش</h2>
+
+                        <form>
+                            <div class="form-group">
+                                <label for="orders-id">شماره سفارش</label>
+                                <input type="text" id="orders-id" placeholder="شماره سفارش خود را وارد کنید">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">شماره موبایل</label>
+                                <input type="tel" id="phone" placeholder="مثلا 09123456789">
+                            </div>
+
+                            <button type="submit">پیگیری سفارش</button>
+                        </form>
+                    </div>
+
+                    <div class="order-status">
+                        <h2>نمونه وضعیت سفارش</h2>
+
+                        <div class="order-info">
+                            <p>شماره سفارش : <strong>SP-1025</strong></p>
+                            <P>تاریخ ثبت : <strong>1405/01/01</strong></P>
+                            <p>وضعیت فعلی : <strong>درحال ارسال</strong></p>
+                        </div>
+
+                        <div class="order-steps">
+                            <div class="step completed">
+                                <span>1</span>
+                                <p>ثبت سفارش</p>
+                            </div>
+
+                            <div class="step completed">
+                                <span>2</span>
+                                <p>تایید سفارش</p>
+                            </div>
+
+                            <div class="step active">
+                                <span>3</span>
+                                <p>ارسال سفارش</p>
+                            </div>
+
+                            <div class="step">
+                                <span>4</span>
+                                <p>تحویل سفارش</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+        </main>
+
+        <footer>
+            <div class="container">
+                <p>© تمامی حقوق برای Spider-Sport محفوظ است.</p>
+                <p>با ما، قهرمانی نزدیک‌تر است!</p>
+            </div>
+        </footer>
+        
+    </body>
+</html>
