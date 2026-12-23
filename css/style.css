@@ -942,3 +942,143 @@ header nav li {
         font-size: 11px;
     }
 }
+
+
+/* Payment Page */
+
+.payment-page {
+    width: 85%;
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.payment-page h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.payment-page > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.payment-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid #e62429;
+    text-align: right;
+}
+
+.payment-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label,
+.form-group legend {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #e62429;
+}
+
+.form-group fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.radio-option label {
+    margin: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.radio-option input {
+    accent-color: #e62429;
+}
+
+.payment-submit {
+    width: 100%;
+    padding: 14px;
+    background-color: #e62429;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.payment-submit:hover {
+    background-color: #b91c22;
+}
+fieldset.form-group {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+fieldset.form-group legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.radio-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #e62429;
+    cursor: pointer;
+}
+
+.radio-option label {
+    cursor: pointer;
+    font-weight: normal;
+}
