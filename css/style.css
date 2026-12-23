@@ -762,3 +762,183 @@ header nav li {
 .logo a:hover {
     color: #e62429;
 }
+
+
+
+/* Orders Page */
+
+.orders-page {
+    width: 85%;
+    margin: 50px auto;
+}
+
+.orders-page h1 {
+    text-align: center;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.orders-page > .container > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.tracking-box {
+    width: 450px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid #e62429;
+}
+
+.tracking-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #111;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.tracking-box button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e62429;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tracking-box button:hover {
+    background-color: #b91c20;
+}
+
+.orders-page .container {
+    display: block;
+}
+
+.orders-page h1,
+.orders-page > .container > p {
+    text-align: center;
+}
+
+
+
+/* Order Status */
+
+.order-status {
+    width: 750px;
+    max-width: 100%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.order-status h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #111;
+}
+
+.order-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.order-info p {
+    margin: 0;
+    color: #555;
+}
+
+.order-steps {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 35px;
+    position: relative;
+}
+
+.step {
+    text-align: center;
+    flex: 1;
+    position: relative;
+}
+
+.step span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background-color: #ddd;
+    color: #555;
+    font-weight: bold;
+}
+
+.step p {
+    font-size: 14px;
+    color: #777;
+}
+
+.step.completed span {
+    background-color: #28a745;
+    color: white;
+}
+
+.step.active span {
+    background-color: #e62429;
+    color: white;
+    box-shadow: 0 0 0 5px rgba(230, 36, 41, 0.15);
+}
+
+.step.completed p,
+.step.active p {
+    color: #111;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .order-status {
+        padding: 20px 12px;
+    }
+
+    .order-info {
+        flex-direction: column;
+    }
+
+    .step p {
+        font-size: 11px;
+    }
+}
