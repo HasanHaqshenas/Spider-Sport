@@ -1666,6 +1666,7 @@ fieldset.form-group legend {
     margin: 10px 0 15px;
 }
 
+/* Discount */
 .discount-badge {
     position: absolute;
     top: 12px;
@@ -1673,7 +1674,7 @@ fieldset.form-group legend {
     background-color: var(--primary-color);
     color: var(--white-color);
     padding: 6px 10px;
-    border-radius: 5px;
+    border-radius: 6px;
     font-size: 13px;
     z-index: 1;
 }
@@ -1885,18 +1886,6 @@ fieldset.form-group legend {
     background-color: var(--dark-color);
 }
 
-/* Discount */
-.discount-badge {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    background-color: var(--primary-color);
-    color: var(--white-color);
-    padding: 6px 10px;
-    border-radius: 6px;
-    font-size: 13px;
-    z-index: 1;
-}
 
 .old-price {
     text-decoration: line-through;
