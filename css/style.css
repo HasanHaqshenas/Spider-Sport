@@ -1374,3 +1374,271 @@ fieldset.form-group legend {
     }
 }
 
+
+/* Homepage Completion */
+
+/* Sticky Header */
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Header Logo */
+.main-header .logo h1 {
+    margin: 0;
+}
+
+.main-header .logo a {
+    color: white;
+    text-decoration: none;
+}
+
+.main-header .logo span {
+    color: #e62429;
+}
+
+/* Cart Counter */
+.main-header .cart a span {
+    display: inline-block;
+    background-color: white;
+    color: #e62429;
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Category Links */
+.category-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Offers Section */
+.offers {
+    padding: 55px 0;
+    background-color: #fff;
+}
+
+.offers .container,
+.benefits .container {
+    display: block;
+    width: 85%;
+    margin: auto;
+}
+
+.offers h2,
+.benefits h2 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.section-description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* Home Product Cards */
+.home-product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.home-product-card {
+    position: relative;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.home-product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.17);
+}
+
+.home-product-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.home-product-card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #222;
+}
+
+.old-price {
+    color: #888;
+    text-decoration: line-through;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.new-price {
+    color: #e62429;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 10px 0 15px;
+}
+
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #e62429;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    z-index: 1;
+}
+
+.home-product-card a {
+    display: inline-block;
+    padding: 9px 18px;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.home-product-card a:hover {
+    background-color: #e62429;
+}
+
+/* Featured Products */
+.popular-products .home-product-card {
+    padding-bottom: 20px;
+}
+
+.all-products-link {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.all-products-link a {
+    display: inline-block;
+    background-color: #e62429;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.all-products-link a:hover {
+    background-color: #b7191d;
+}
+
+/* Benefits */
+.benefits {
+    padding: 55px 0;
+    background-color: #f5f5f5;
+}
+
+.benefit-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.benefit-card {
+    background-color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+}
+
+.benefit-card span {
+    font-size: 35px;
+}
+
+.benefit-card h3 {
+    margin: 15px 0 10px;
+    color: #222;
+}
+
+.benefit-card p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* Footer Links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin: 20px 0;
+}
+
+.footer-links a,
+.footer-container > p a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-container > p a:hover {
+    color: #e62429;
+}
+
+/* Responsive Homepage */
+@media (max-width: 900px) {
+    .home-product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefit-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .offers .container,
+    .benefits .container {
+        width: 90%;
+    }
+
+    .home-product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-list {
+        grid-template-columns: 1fr;
+    }
+
+    .main-header .container {
+        gap: 15px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
