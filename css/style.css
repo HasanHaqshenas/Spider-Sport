@@ -1642,3 +1642,140 @@ fieldset.form-group legend {
         gap: 12px;
     }
 }
+
+
+/* Products Search */
+.product-search {
+    width: 90%;
+    max-width: 600px;
+    margin: 30px auto;
+    display: flex;
+    gap: 10px;
+}
+
+.product-search input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.product-search button,
+.product-categories button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e62429;
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-search button:hover,
+.product-categories button:hover {
+    background-color: #111;
+}
+
+/* Product Categories */
+.product-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px auto 40px;
+    width: 90%;
+}
+
+.product-categories button:first-child {
+    background-color: #111;
+}
+
+/* Product Cards */
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 90%;
+    margin: auto;
+    gap: 25px;
+}
+
+.product-card {
+    width: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    margin: 12px 0;
+}
+
+.product-card p {
+    margin: 10px 0;
+}
+
+.product-card button {
+    width: 100%;
+    padding: 10px;
+    background-color: #e62429;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-card button:hover {
+    background-color: #111;
+}
+
+/* Discount */
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #e62429;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    z-index: 1;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 14px;
+}
+
+.price {
+    color: #e62429;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .products-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .products-container {
+        grid-template-columns: 1fr;
+    }
+
+    .product-search {
+        flex-direction: column;
+    }
+}
