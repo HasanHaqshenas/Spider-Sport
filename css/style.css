@@ -135,18 +135,22 @@ header {
     gap: 25px;
 }
 
-.product-card {
-    width: 260px;
-    background-color: var(--white-color);
-    padding: 20px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+.product-card button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 7px;
+    font-family: 'Vazirmatn', sans-serif;
+    font-size: 15px;
+    cursor: pointer;
     transition: 0.3s;
 }
 
-.product-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+.product-card button:hover {
+    background-color: var(--dark-color);
+    transform: scale(1.04);
 }
 
 
@@ -169,25 +173,6 @@ header {
     font-weight: bold;
     margin-bottom: 18px;
 }
-
-.product-card button {
-    width: 100%;
-    padding: 12px;
-    background-color: var(--primary-color);
-    color: var(--white-color);
-    border: none;
-    border-radius: 7px;
-    font-family: 'Vazirmatn', sans-serif;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.product-card button:hover {
-    background-color: #b71c1c;
-    transform: scale(1.04);
-}
-
 
 
 /* Footer */
@@ -1873,21 +1858,6 @@ fieldset.form-group legend {
     margin: 10px 0;
 }
 
-.product-card button {
-    width: 100%;
-    padding: 10px;
-    background-color: var(--primary-color);
-    color: var(--white-color);
-    border: none;
-    border-radius: 7px;
-    font-family: inherit;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.product-card button:hover {
-    background-color: var(--dark-color);
-}
 
 
 .old-price {
