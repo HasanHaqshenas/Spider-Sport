@@ -1,100 +1,244 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spider-Sport | صفحه اصلی</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <header>
+    <!-- Header -->
+    <header class="main-header">
         <div class="container">
+
             <div class="logo">
-                <a href="index.html">Spider-Sport</a>
+                <h1><a href="index.html">Spider<span>-Sport</span></a></h1>
             </div>
 
             <nav>
                 <ul>
                     <li><a href="index.html">صفحه اصلی</a></li>
                     <li><a href="products.html">محصولات</a></li>
-                    <li><a href="orders.html">پیگیری سفارش ها</a></li>
-                    <li><a href="cart.html">سبد خرید</a></li>
+                    <li><a href="orders.html">پیگیری سفارش‌ها</a></li>
+                    <li><a href="#about">درباره ما</a></li>
                 </ul>
             </nav>
+
+            <div class="cart">
+                <a href="cart.html">سبد خرید 🛒 <span>۰</span></a>
+            </div>
+
         </div>
     </header>
-    
 
     <main>
+
+        <!-- Hero -->
         <section class="hero">
             <div class="hero-content">
-                <h1>با ما، قهرمانی نزدیکتر است!</h1>
-                <p>تجهیزات مورد نیاز برای رسیدن به موفقیت</p>
+                <h1>با ما، قهرمانی نزدیک‌تر است!</h1>
+                <p>تجهیزات مورد نیازت برای رسیدن به موفقیت</p>
                 <a href="products.html">مشاهده محصولات</a>
             </div>
         </section>
 
+        <!-- Categories -->
         <section class="categories">
             <div class="container">
-                <h2>دسته بندی محصولات</h2>
+
+                <h2>دسته‌بندی محصولات</h2>
 
                 <div class="category-list">
-                    <div class="category-card">
+
+                    <a href="products.html" class="category-card">
                         <img src="images/football.jpg" alt="فوتبال">
                         <h3>فوتبال</h3>
-                    </div>
+                    </a>
 
-                    <div class="category-card">
+                    <a href="products.html" class="category-card">
                         <img src="images/basketball.jpg" alt="بسکتبال">
                         <h3>بسکتبال</h3>
-                    </div>
+                    </a>
 
-                    <div class="category-card">
+                    <a href="products.html" class="category-card">
                         <img src="images/shoes.jpg" alt="کفش ورزشی">
                         <h3>کفش ورزشی</h3>
-                    </div>
+                    </a>
 
-                    <div class="category-card">
+                    <a href="products.html" class="category-card">
                         <img src="images/jersey.jpg" alt="لباس ورزشی">
                         <h3>لباس ورزشی</h3>
-                    </div>
+                    </a>
+
                 </div>
             </div>
         </section>
 
+        <!-- Special Offers -->
+        <section class="offers">
+            <div class="container">
+
+                <h2>پیشنهادهای ویژه و تخفیف‌دار</h2>
+                <p class="section-description">فرصتی برای خرید تجهیزات ورزشی با قیمت مناسب‌تر!</p>
+
+                <div class="home-product-list">
+
+                    <div class="home-product-card">
+                        <div class="product-image">
+                            <span class="discount-badge">۱۴٪ تخفیف</span>
+                            <img src="images/football.jpg" alt="توپ فوتبال">
+                        </div>
+                        <h3>توپ فوتبال</h3>
+                        <p class="old-price">۱,۵۰۰,۰۰۰ تومان</p>
+                        <p class="new-price">۱,۲۹۰,۰۰۰ تومان</p>
+                        <a href="product.html?id=1">مشاهده محصول</a>
+                    </div>
+
+                    <div class="home-product-card">
+                        <div class="product-image">
+                            <span class="discount-badge">۱۸٪ تخفیف</span>
+                            <img src="images/basketball.jpg" alt="توپ بسکتبال">
+                        </div>
+                        <h3>توپ بسکتبال</h3>
+                        <p class="old-price">۱,۲۰۰,۰۰۰ تومان</p>
+                        <p class="new-price">۹۹۰,۰۰۰ تومان</p>
+                        <a href="product.html?id=2">مشاهده محصول</a>
+                    </div>
+
+                    <div class="home-product-card">
+                        <div class="product-image">
+                            <span class="discount-badge">۱۱٪ تخفیف</span>
+                            <img src="images/shoes.jpg" alt="کفش ورزشی">
+                        </div>
+                        <h3>کفش ورزشی</h3>
+                        <p class="old-price">۳,۸۰۰,۰۰۰ تومان</p>
+                        <p class="new-price">۳,۳۹۰,۰۰۰ تومان</p>
+                        <a href="product.html?id=3">مشاهده محصول</a>
+                    </div>
+
+                    <div class="home-product-card">
+                        <div class="product-image">
+                            <span class="discount-badge">۱۷٪ تخفیف</span>
+                            <img src="images/jersey.jpg" alt="پیراهن ورزشی">
+                        </div>
+                        <h3>پیراهن ورزشی</h3>
+                        <p class="old-price">۹۵۰,۰۰۰ تومان</p>
+                        <p class="new-price">۷۹۰,۰۰۰ تومان</p>
+                        <a href="product.html?id=4">مشاهده محصول</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
         <section class="popular-products">
             <div class="container">
+
                 <h2>محصولات محبوب</h2>
 
-                <div class="popular-list">
-                    <div class="popular-card">
+                <div class="home-product-list">
+
+                    <div class="home-product-card">
                         <img src="images/football.jpg" alt="توپ فوتبال">
                         <h3>توپ فوتبال</h3>
-                        <p>۱,۵۰۰,۰۰۰ تومان</p>
-                        <a href="product.html">مشاهده محصول</a>
+                        <p class="new-price">۱,۵۰۰,۰۰۰ تومان</p>
+                        <a href="product.html?id=1">مشاهده محصول</a>
                     </div>
 
-                    <div class="popular-card">
+                    <div class="home-product-card">
                         <img src="images/basketball.jpg" alt="توپ بسکتبال">
                         <h3>توپ بسکتبال</h3>
-                        <p>۱,۲۰۰,۰۰۰ تومان</p>
-                        <a href="product.html">مشاهده محصول</a>
+                        <p class="new-price">۱,۲۰۰,۰۰۰ تومان</p>
+                        <a href="product.html?id=2">مشاهده محصول</a>
                     </div>
+
+                    <div class="home-product-card">
+                        <img src="images/shoes.jpg" alt="کفش ورزشی">
+                        <h3>کفش ورزشی</h3>
+                        <p class="new-price">۳,۸۰۰,۰۰۰ تومان</p>
+                        <a href="product.html?id=3">مشاهده محصول</a>
+                    </div>
+
+                    <div class="home-product-card">
+                        <img src="images/jersey.jpg" alt="پیراهن ورزشی">
+                        <h3>پیراهن ورزشی</h3>
+                        <p class="new-price">۹۵۰,۰۰۰ تومان</p>
+                        <a href="product.html?id=4">مشاهده محصول</a>
+                    </div>
+
+                </div>
+
+                <div class="all-products-link">
+                    <a href="products.html">مشاهده همه محصولات</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Store Benefits -->
+        <section class="benefits">
+            <div class="container">
+
+                <h2>چرا Spider-Sport؟</h2>
+
+                <div class="benefit-list">
+
+                    <div class="benefit-card">
+                        <span>🚚</span>
+                        <h3>ارسال سریع</h3>
+                        <p>ارسال سفارش‌ها در کوتاه‌ترین زمان ممکن</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <span>🛡️</span>
+                        <h3>ضمانت کیفیت</h3>
+                        <p>ارائه محصولات باکیفیت و قابل اعتماد</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <span>🎧</span>
+                        <h3>پشتیبانی</h3>
+                        <p>پاسخ‌گویی و همراهی در مسیر خرید</p>
+                    </div>
+
                 </div>
             </div>
         </section>
 
     </main>
 
+    <!-- Footer -->
+    <footer id="about">
+        <div class="footer-container">
 
-    <footer>
-            <div class="container">
-                <p>© تمامی حقوق برای Spider-Sport محفوظ است.</p>
-                <p>با ما، قهرمانی نزدیک‌تر است!</p>
+            <h2>Spider-Sport</h2>
+            <p>همراه تو در مسیر قهرمانی!</p>
+
+            <div class="footer-links">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="products.html">محصولات</a>
+                <a href="cart.html">سبد خرید</a>
+                <a href="orders.html">پیگیری سفارش‌ها</a>
             </div>
-        </footer>
 
+            <p>نام و نام خانوادگی: [نام شما]</p>
+            <p>شماره دانشجویی: [شماره دانشجویی]</p>
+
+            <p>
+                <a href="https://github.com/HasanHaqshenas/Spider-Sport.git"
+                   target="_blank">
+                    صفحه پروژه در GitHub
+                </a>
+            </p>
+
+            <p>© تمامی حقوق برای Spider-Sport محفوظ است.</p>
+
+        </div>
+    </footer>
 
 </body>
 </html>
