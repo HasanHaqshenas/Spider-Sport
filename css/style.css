@@ -530,6 +530,137 @@ header nav li {
 }
 
 
+/* Breadcrumb */
+.breadcrumb a {
+    color: #e62429;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #111;
+}
+
+/* Product Information */
+.stock-status {
+    color: #16803c;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.product-option,
+.product-quantity {
+    margin: 18px 0;
+}
+
+.product-option select,
+.product-quantity input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    margin-right: 8px;
+}
+
+.description {
+    line-height: 2;
+    margin: 25px 0;
+    color: #555;
+}
+
+.add-to-cart,
+.back-to-products {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin: 8px 5px;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.add-to-cart {
+    background-color: #e62429;
+    color: white;
+}
+
+.back-to-products {
+    background-color: #111;
+    color: white;
+}
+
+.add-to-cart:hover,
+.back-to-products:hover {
+    background-color: #555;
+}
+
+/* Product Specifications */
+.product-specifications table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-specifications th,
+.product-specifications td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: right;
+}
+
+.product-specifications th {
+    background-color: #111;
+    color: white;
+}
+
+.product-specifications tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+/* Similar Products */
+.similar-products .product-card a {
+    display: inline-block;
+    color: #e62429;
+    text-decoration: none;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Responsive Product Details */
+@media (max-width: 768px) {
+    .product-details {
+        flex-direction: column;
+        width: 90%;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .product-image img {
+        max-width: 100%;
+        height: 250px;
+    }
+
+    .product-info {
+        width: 100%;
+    }
+
+    .product-specifications,
+    .similar-products {
+        width: 90%;
+    }
+
+    .similar-products .products-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .similar-products .products-container {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Shopping Cart */
 
 .cart-section {
