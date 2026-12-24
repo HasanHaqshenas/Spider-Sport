@@ -1,3 +1,13 @@
+/* CSS Variables */
+:root {
+    --primary-color: #e62429;
+    --dark-color: #111;
+    --white-color: #fff;
+    --text-color: #333;
+    --light-text-color: #ccc;
+    --background-color: #f5f5f5;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -13,9 +23,9 @@ body {
 /* Header */
 
 header {
-    background-color: #111;
+    background-color: var(--dark-color);
     padding: 20px 0;
-    border-bottom: 3px solid #e62429;
+    border-bottom: 3px solid var(--primary-color);
 }
 
 .container {
@@ -27,12 +37,12 @@ header {
 }
 
 .logo h1 {
-    color: white;
+    color: var(--white-color);
     font-size: 28px;
 }
 
 .logo span {
-    color: #e62429;
+    color: var(--primary-color);
 }
 
 nav ul {
@@ -45,23 +55,23 @@ nav ul {
 
 
 nav a {
-    color: white;
+    color: var(--white-color);
     text-decoration: none;
     font-size: 16px;
     transition: 0.3s;
 }
 
 nav a:hover {
-    color: #e62429;
+    color: var(--primary-color);
 }
 
 
 
 
 .cart a {
-    color: white;
+    color: var(--white-color);
     text-decoration: none;
-    background-color: #e62429;
+    background-color: var(--primary-color);
     padding: 10px 15px;
     border-radius: 6px;
     transition: 0.3s;
@@ -95,13 +105,13 @@ header {
 .products-section {
     padding: 50px 0;
     text-align: center;
-    background-color: #f5f5f5;
+    background-color: var(--background-color);
     min-height: 80vh;
 }
 
 .products-section h2 {
     font-size: 30px;
-    color: #111;
+    color: var(--dark-color);
     margin-bottom: 10px;
 }
 
@@ -124,7 +134,7 @@ header {
 
 .product-card {
     width: 260px;
-    background-color: white;
+    background-color: var(--white-color);
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
@@ -151,7 +161,7 @@ header {
 }
 
 .product-card .price {
-    color: #e62429;
+    color: var(--primary-color);
     font-size: 18px;
     font-weight: bold;
     margin-bottom: 18px;
@@ -160,8 +170,8 @@ header {
 .product-card button {
     width: 100%;
     padding: 12px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     border: none;
     border-radius: 7px;
     font-family: 'Vazirmatn', sans-serif;
@@ -179,25 +189,25 @@ header {
 
 /* Footer */
 footer {
-    background-color: #111;
-    color: white;
+    background-color: var(--dark-color);
+    color: var(--white-color);
     padding: 30px 0;
     text-align: center;
-    border-top: 3px solid #e62429;
+    border-top: 3px solid var(--primary-color);
 }
 
 .footer-container h2 {
-    color: white;
+    color: var(--white-color);
     font-size: 24px;
     margin-bottom: 10px;
 }
 
 .footer-container h2::first-letter {
-    color: #e62429;
+    color: var(--primary-color);
 }
 
 .footer-container p {
-    color: #ccc;
+    color: var(--light-text-color);
     font-size: 14px;
     margin: 8px 0;
 }
@@ -212,14 +222,14 @@ footer {
 
 .footer-links a,
 .footer-container > p a {
-    color: white;
+    color: var(--white-color);
     text-decoration: none;
     transition: 0.3s;
 }
 
 .footer-links a:hover,
 .footer-container > p a:hover {
-    color: #e62429;
+    color: var(--primary-color);
 }
 
 /* Responsive Design */
@@ -271,7 +281,7 @@ footer {
     display: flex;
     align-items: center;
     gap: 50px;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
     min-height: 400px;
@@ -295,12 +305,12 @@ footer {
 
 .product-info h2 {
     font-size: 30px;
-    color: #111;
+    color: var(--dark-color);
     margin-bottom: 20px;
 }
 
 .product-info .price {
-    color: #e62429;
+    color: var(--primary-color);
     font-size: 24px;
     font-weight: bold;
     margin-bottom: 25px;
@@ -314,8 +324,8 @@ footer {
 }
 
 .product-info button {
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     border: none;
     padding: 14px 25px;
     border-radius: 8px;
@@ -372,13 +382,13 @@ header nav li {
 }
 
 .product-link:hover h3 {
-    color: #e62429;
+    color: var(--primary-color);
 }
 
 .back-to-products {
     display: inline-block;
     margin-right: 15px;
-    color: #e62429;
+    color: var(--primary-color);
     text-decoration: none;
     font-size: 15px;
     transition: 0.3s;
@@ -397,7 +407,7 @@ header nav li {
 }
 
 .breadcrumb a {
-    color: #e62429;
+    color: var(--primary-color);
     text-decoration: none;
 }
 
@@ -428,7 +438,7 @@ header nav li {
 .product-option select {
     width: 180px;
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--light-text-color);
     border-radius: 6px;
     font-family: 'Vazirmatn', sans-serif;
 }
@@ -446,7 +456,7 @@ header nav li {
 .product-quantity input {
     width: 100px;
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--light-text-color);
     border-radius: 6px;
     font-family: 'Vazirmatn', sans-serif;
     font-size: 15px;
@@ -454,8 +464,8 @@ header nav li {
 
 .add-to-cart {
     display: inline-block;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     text-decoration: none;
     padding: 14px 25px;
     border-radius: 8px;
@@ -482,7 +492,7 @@ header nav li {
 .product-specifications table {
     width: 100%;
     border-collapse: collapse;
-    background-color: white;
+    background-color: var(--white-color);
 }
 
 .product-specifications th,
@@ -493,13 +503,13 @@ header nav li {
 }
 
 .product-specifications th {
-    background-color: #111;
-    color: white;
+    background-color: var(--dark-color);
+    color: var(--white-color);
     width: 30%;
 }
 
 .product-specifications tr:nth-child(even) {
-    background-color: #f5f5f5;
+    background-color: var(--background-color);
 }
 
 .similar-products {
@@ -510,7 +520,7 @@ header nav li {
 .similar-products h2 {
     font-size: 25px;
     margin-bottom: 25px;
-    border-right: 5px solid #e62429;
+    border-right: 5px solid var(--primary-color);
     padding-right: 12px;
 }
 
@@ -522,7 +532,7 @@ header nav li {
 
 .similar-products .product-card {
     flex: 1;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 10px;
     padding: 15px;
     text-align: center;
@@ -540,33 +550,33 @@ header nav li {
 }
 
 .similar-products .product-card p {
-    color: #e62429;
+    color: var(--primary-color);
     font-weight: bold;
 }
 
 .similar-products .product-card a {
     display: inline-block;
     margin-top: 10px;
-    background-color: #111;
-    color: white;
+    background-color: var(--dark-color);
+    color: var(--white-color);
     padding: 8px 18px;
     border-radius: 5px;
     text-decoration: none;
 }
 
 .similar-products .product-card a:hover {
-    background-color: #e62429;
+    background-color: var(--primary-color);
 }
 
 
 /* Breadcrumb */
 .breadcrumb a {
-    color: #e62429;
+    color: var(--primary-color);
     text-decoration: none;
 }
 
 .breadcrumb a:hover {
-    color: #111;
+    color: var(--dark-color);
 }
 
 /* Product Information */
@@ -584,7 +594,7 @@ header nav li {
 .product-option select,
 .product-quantity input {
     padding: 8px 12px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--light-text-color);
     border-radius: 6px;
     font-family: inherit;
     margin-right: 8px;
@@ -608,13 +618,13 @@ header nav li {
 }
 
 .add-to-cart {
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
 }
 
 .back-to-products {
-    background-color: #111;
-    color: white;
+    background-color: var(--dark-color);
+    color: var(--white-color);
 }
 
 .add-to-cart:hover,
@@ -626,7 +636,7 @@ header nav li {
 .product-specifications table {
     width: 100%;
     border-collapse: collapse;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 10px;
     overflow: hidden;
 }
@@ -639,18 +649,18 @@ header nav li {
 }
 
 .product-specifications th {
-    background-color: #111;
-    color: white;
+    background-color: var(--dark-color);
+    color: var(--white-color);
 }
 
 .product-specifications tr:nth-child(even) {
-    background-color: #f5f5f5;
+    background-color: var(--background-color);
 }
 
 /* Similar Products */
 .similar-products .product-card a {
     display: inline-block;
-    color: #e62429;
+    color: var(--primary-color);
     text-decoration: none;
     margin-top: 10px;
     font-weight: bold;
@@ -700,7 +710,7 @@ header nav li {
 .cart-section h1 {
     text-align: center;
     margin-bottom: 40px;
-    color: #e62429;
+    color: var(--primary-color);
 }
 
 .cart-content {
@@ -719,7 +729,7 @@ header nav li {
 .cart-summary {
     flex: 1;
     background-color: #1a1a1a;
-    color: white;
+    color: var(--white-color);
     padding: 25px;
     border-radius: 12px;
 }
@@ -731,7 +741,7 @@ header nav li {
     display: flex;
     align-items: center;
     gap: 25px;
-    background-color: white;
+    background-color: var(--white-color);
     padding: 20px;
     margin-bottom: 20px;
     border-radius: 12px;
@@ -783,15 +793,15 @@ header nav li {
     height: 28px;
     border: none;
     border-radius: 5px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     font-size: 16px;
     cursor: pointer;
 }
 
 .remove-btn {
     background-color: #222;
-    color: white;
+    color: var(--white-color);
     border: none;
     padding: 8px 12px;
     border-radius: 6px;
@@ -800,7 +810,7 @@ header nav li {
 }
 
 .remove-btn:hover {
-    background-color: #e62429;
+    background-color: var(--primary-color);
 }
 
 
@@ -809,7 +819,7 @@ header nav li {
 
 .cart-summary h2 {
     margin-bottom: 20px;
-    color: white;
+    color: var(--white-color);
 }
 
 .summary-row {
@@ -839,8 +849,8 @@ header nav li {
 }
 
 .checkout-btn {
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
 }
 
 .checkout-btn:hover {
@@ -848,8 +858,8 @@ header nav li {
 }
 
 .continue-shopping {
-    background-color: #333;
-    color: white;
+    background-color: var(--text-color);
+    color: var(--white-color);
 }
 
 .continue-shopping:hover {
@@ -912,7 +922,7 @@ header nav li {
 
 
 .logo a {
-    color: white;
+    color: var(--white-color);
     text-decoration: none;
     font-size: 22px;
     font-weight: bold;
@@ -920,7 +930,7 @@ header nav li {
 }
 
 .logo a:hover {
-    color: #e62429;
+    color: var(--primary-color);
 }
 
 
@@ -934,7 +944,7 @@ header nav li {
 
 .orders-page h1 {
     text-align: center;
-    color: #111;
+    color: var(--dark-color);
     margin-bottom: 15px;
 }
 
@@ -949,16 +959,16 @@ header nav li {
     max-width: 100%;
     margin: 0 auto;
     padding: 30px;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 12px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-    border-top: 4px solid #e62429;
+    border-top: 4px solid var(--primary-color);
 }
 
 .tracking-box h2 {
     text-align: center;
     margin-bottom: 25px;
-    color: #111;
+    color: var(--dark-color);
 }
 
 .form-group {
@@ -974,7 +984,7 @@ header nav li {
 .form-group input {
     width: 100%;
     padding: 12px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--light-text-color);
     border-radius: 6px;
     font-family: inherit;
     box-sizing: border-box;
@@ -983,8 +993,8 @@ header nav li {
 .tracking-box button {
     width: 100%;
     padding: 12px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     border: none;
     border-radius: 6px;
     font-family: inherit;
@@ -1015,7 +1025,7 @@ header nav li {
     max-width: 100%;
     margin: 50px auto;
     padding: 30px;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 12px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
     box-sizing: border-box;
@@ -1024,7 +1034,7 @@ header nav li {
 .order-status h2 {
     text-align: center;
     margin-bottom: 25px;
-    color: #111;
+    color: var(--dark-color);
 }
 
 .order-info {
@@ -1074,18 +1084,18 @@ header nav li {
 
 .step.completed span {
     background-color: #28a745;
-    color: white;
+    color: var(--white-color);
 }
 
 .step.active span {
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     box-shadow: 0 0 0 5px rgba(230, 36, 41, 0.15);
 }
 
 .step.completed p,
 .step.active p {
-    color: #111;
+    color: var(--dark-color);
     font-weight: bold;
 }
 
@@ -1127,10 +1137,10 @@ header nav li {
     max-width: 600px;
     margin: 0 auto;
     padding: 30px;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-    border-top: 4px solid #e62429;
+    border-top: 4px solid var(--primary-color);
     text-align: right;
 }
 
@@ -1155,7 +1165,7 @@ header nav li {
 .form-group textarea {
     width: 100%;
     padding: 13px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--light-text-color);
     border-radius: 7px;
     font-family: inherit;
     font-size: 14px;
@@ -1169,7 +1179,7 @@ header nav li {
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: #e62429;
+    border-color: var(--primary-color);
 }
 
 .form-group fieldset {
@@ -1192,14 +1202,14 @@ header nav li {
 }
 
 .radio-option input {
-    accent-color: #e62429;
+    accent-color: var(--primary-color);
 }
 
 .payment-submit {
     width: 100%;
     padding: 14px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     border: none;
     border-radius: 7px;
     font-family: inherit;
@@ -1234,7 +1244,7 @@ fieldset.form-group legend {
 .radio-option input {
     width: 17px;
     height: 17px;
-    accent-color: #e62429;
+    accent-color: var(--primary-color);
     cursor: pointer;
 }
 
@@ -1259,11 +1269,11 @@ fieldset.form-group legend {
     max-width: 650px;
     margin: 0 auto;
     padding: 45px 35px;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
     text-align: center;
-    border-top: 5px solid #e62429;
+    border-top: 5px solid var(--primary-color);
 }
 
 .success-icon {
@@ -1298,7 +1308,7 @@ fieldset.form-group legend {
 
 .success-details p {
     margin: 10px 0;
-    color: #333;
+    color: var(--text-color);
 }
 
 .success-actions {
@@ -1311,8 +1321,8 @@ fieldset.form-group legend {
 .success-actions a {
     display: inline-block;
     padding: 12px 25px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     text-decoration: none;
     border-radius: 7px;
     transition: 0.3s;
@@ -1359,12 +1369,12 @@ fieldset.form-group legend {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: linear-gradient(120deg, #111111 20%, #252525 55%, #8b1015 100%);
+    background: linear-gradient(120deg, var(--dark-color)111 20%, #252525 55%, #8b1015 100%);
     
 }
 
 .hero-content h1 {
-    color: white;
+    color: var(--white-color);
     position: relative;
     padding-bottom: 18px;
 }
@@ -1374,7 +1384,7 @@ fieldset.form-group legend {
     display: block;
     width: 80px;
     height: 4px;
-    background-color: #e62429;
+    background-color: var(--primary-color);
     margin: 15px auto 0;
     border-radius: 5px;
 }
@@ -1388,8 +1398,8 @@ fieldset.form-group legend {
 .hero-content a {
     display: inline-block;
     padding: 13px 30px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     text-decoration: none;
     border-radius: 7px;
     transition: 0.3s;
@@ -1427,7 +1437,7 @@ fieldset.form-group legend {
 }
 
 .category-card {
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 12px;
     overflow: hidden;
     text-align: center;
@@ -1453,7 +1463,7 @@ fieldset.form-group legend {
 
 /* Popular Products */
 .popular-products {
-    background-color: #f5f5f5;
+    background-color: var(--background-color);
 }
 
 .popular-list {
@@ -1465,7 +1475,7 @@ fieldset.form-group legend {
 }
 
 .popular-card {
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 12px;
     overflow: hidden;
     text-align: center;
@@ -1485,7 +1495,7 @@ fieldset.form-group legend {
 }
 
 .popular-card p {
-    color: #e62429;
+    color: var(--primary-color);
     font-weight: bold;
     margin-bottom: 15px;
 }
@@ -1494,14 +1504,14 @@ fieldset.form-group legend {
     display: inline-block;
     padding: 10px 22px;
     background-color: #222;
-    color: white;
+    color: var(--white-color);
     text-decoration: none;
     border-radius: 6px;
     transition: 0.3s;
 }
 
 .popular-card a:hover {
-    background-color: #e62429;
+    background-color: var(--primary-color);
 }
 
 /* Responsive */
@@ -1550,19 +1560,19 @@ fieldset.form-group legend {
 }
 
 .main-header .logo a {
-    color: white;
+    color: var(--white-color);
     text-decoration: none;
 }
 
 .main-header .logo span {
-    color: #e62429;
+    color: var(--primary-color);
 }
 
 /* Cart Counter */
 .main-header .cart a span {
     display: inline-block;
-    background-color: white;
-    color: #e62429;
+    background-color: var(--white-color);
+    color: var(--primary-color);
     width: 22px;
     height: 22px;
     line-height: 22px;
@@ -1615,7 +1625,7 @@ fieldset.form-group legend {
 
 .home-product-card {
     position: relative;
-    background-color: white;
+    background-color: var(--white-color);
     border-radius: 12px;
     overflow: hidden;
     text-align: center;
@@ -1650,7 +1660,7 @@ fieldset.form-group legend {
 }
 
 .new-price {
-    color: #e62429;
+    color: var(--primary-color);
     font-size: 17px;
     font-weight: bold;
     margin: 10px 0 15px;
@@ -1660,8 +1670,8 @@ fieldset.form-group legend {
     position: absolute;
     top: 12px;
     right: 12px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     padding: 6px 10px;
     border-radius: 5px;
     font-size: 13px;
@@ -1672,14 +1682,14 @@ fieldset.form-group legend {
     display: inline-block;
     padding: 9px 18px;
     background-color: #222;
-    color: white;
+    color: var(--white-color);
     text-decoration: none;
     border-radius: 6px;
     transition: 0.3s;
 }
 
 .home-product-card a:hover {
-    background-color: #e62429;
+    background-color: var(--primary-color);
 }
 
 /* Featured Products */
@@ -1694,8 +1704,8 @@ fieldset.form-group legend {
 
 .all-products-link a {
     display: inline-block;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     text-decoration: none;
     padding: 12px 28px;
     border-radius: 7px;
@@ -1709,7 +1719,7 @@ fieldset.form-group legend {
 /* Benefits */
 .benefits {
     padding: 55px 0;
-    background-color: #f5f5f5;
+    background-color: var(--background-color);
 }
 
 .benefit-list {
@@ -1720,7 +1730,7 @@ fieldset.form-group legend {
 }
 
 .benefit-card {
-    background-color: white;
+    background-color: var(--white-color);
     text-align: center;
     padding: 30px 20px;
     border-radius: 12px;
@@ -1792,7 +1802,7 @@ fieldset.form-group legend {
 .product-search input {
     flex: 1;
     padding: 12px 15px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--light-text-color);
     border-radius: 8px;
     font-family: inherit;
     font-size: 15px;
@@ -1803,8 +1813,8 @@ fieldset.form-group legend {
     padding: 12px 20px;
     border: none;
     border-radius: 8px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     font-family: inherit;
     cursor: pointer;
     transition: 0.3s;
@@ -1812,7 +1822,7 @@ fieldset.form-group legend {
 
 .product-search button:hover,
 .product-categories button:hover {
-    background-color: #111;
+    background-color: var(--dark-color);
 }
 
 /* Product Categories */
@@ -1826,7 +1836,7 @@ fieldset.form-group legend {
 }
 
 .product-categories button:first-child {
-    background-color: #111;
+    background-color: var(--dark-color);
 }
 
 /* Product Cards */
@@ -1862,8 +1872,8 @@ fieldset.form-group legend {
 .product-card button {
     width: 100%;
     padding: 10px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     border: none;
     border-radius: 7px;
     font-family: inherit;
@@ -1872,7 +1882,7 @@ fieldset.form-group legend {
 }
 
 .product-card button:hover {
-    background-color: #111;
+    background-color: var(--dark-color);
 }
 
 /* Discount */
@@ -1880,8 +1890,8 @@ fieldset.form-group legend {
     position: absolute;
     top: 12px;
     right: 12px;
-    background-color: #e62429;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     padding: 6px 10px;
     border-radius: 6px;
     font-size: 13px;
@@ -1895,7 +1905,7 @@ fieldset.form-group legend {
 }
 
 .price {
-    color: #e62429;
+    color: var(--primary-color);
     font-weight: bold;
 }
 
