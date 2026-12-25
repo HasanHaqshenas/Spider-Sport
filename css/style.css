@@ -1358,8 +1358,7 @@ fieldset.form-group legend {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: linear-gradient(120deg, var(--dark-color)111 20%, #252525 55%, #8b1015 100%);
-    
+    background: linear-gradient(120deg, var(--dark-color) 20%, #252525 55%, #8b1015 100%);    
 }
 
 .hero-content h1 {
