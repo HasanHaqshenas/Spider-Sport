@@ -62,14 +62,24 @@
                         </form>
                     </div>
 
-                    <div id="orders-list">
+                    <div id="orders-empty">
+                        <h2>هنوز سفارشی ثبت نکرده‌اید!</h2>
+                        <p>بعد از ثبت سفارش، اطلاعات آن در این قسمت نمایش داده می‌شود.</p>
+                        <a href="products.html">مشاهده محصولات</a>
+                    </div>
 
-                        <div id="orders-empty">
-                            <h2>هنوز سفارشی ثبت نکرده‌اید!</h2>
-                            <p>بعد از ثبت سفارش، اطلاعات آن در این قسمت نمایش داده می‌شود.</p>
-                            <a href="products.html">مشاهده محصولات</a>
-                        </div>
-
+                    <div class="orders-table-wrapper">
+                        <table id="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>شناسه سفارش</th>
+                                    <th>تاریخ</th>
+                                    <th>محصولات و تعداد</th>
+                                    <th>مبلغ نهایی</th>
+                                </tr>
+                            </thead>
+                            <tbody id="orders-list"></tbody>
+                        </table>
                     </div>
 
                 </div>
