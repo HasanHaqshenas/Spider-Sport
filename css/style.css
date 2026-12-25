@@ -1948,3 +1948,26 @@ fieldset.form-group legend {
         gap: 20px;
     }
 }
+
+/* Product Search */
+.search-box {
+    width: 100%;
+    max-width: 450px;
+    margin: 25px auto;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    border-color: #e62429;
+    box-shadow: 0 0 6px rgba(230, 36, 41, 0.2);
+}
