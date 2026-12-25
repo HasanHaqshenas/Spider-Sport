@@ -1971,3 +1971,50 @@ fieldset.form-group legend {
     border-color: #e62429;
     box-shadow: 0 0 6px rgba(230, 36, 41, 0.2);
 }
+
+/* Orders Table */
+.orders-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+#orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#orders-table th,
+#orders-table td {
+    padding: 16px 12px;
+    border: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+#orders-table th {
+    background: #111;
+    color: #fff;
+    font-weight: bold;
+}
+
+#orders-table tbody tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+#orders-table tbody tr:hover {
+    background: #fff0f0;
+}
+
+#orders-table td {
+    color: #333;
+    line-height: 1.8;
+}
+
+#orders-empty {
+    text-align: center;
+    padding: 30px 15px;
+}

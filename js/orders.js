@@ -2,34 +2,31 @@ document.addEventListener("DOMContentLoaded", function () {
     const orders = getOrders();
     const ordersList = document.getElementById("orders-list");
     const ordersEmpty = document.getElementById("orders-empty");
+    const ordersTable = document.getElementById("orders-table");
 
     if (orders.length === 0) {
         ordersEmpty.style.display = "block";
+        ordersTable.style.display = "none";
         return;
     }
 
     ordersEmpty.style.display = "none";
+    ordersTable.style.display = "table";
 
-    orders.forEach(order => {
-        const orderElement = document.createElement("div");
-        orderElement.className = "order-status";
+    orders.slice().reverse().forEach(order => {
+        const row = document.createElement("tr");
 
-        let productsHTML = "";
+        const products = order.items.map(item => {
+            return `${item.name} (تعداد: ${item.qty})`;
+        }).join("، ");
 
-        order.items.forEach(item => {
-            productsHTML += `
-                <p>${item.name} - تعداد: ${item.qty}</p>
-            `;
-        });
-
-        orderElement.innerHTML = `
-            <h2>سفارش شماره ${order.id}</h2>
-            <p>تاریخ ثبت: ${order.date}</p>
-            <p>نام خریدار: ${order.customer.fullname}</p>
-            <div>${productsHTML}</div>
-            <p>مبلغ کل: ${order.total.toLocaleString("fa-IR")} تومان</p>
+        row.innerHTML = `
+            <td>${order.id}</td>
+            <td>${order.date}</td>
+            <td>${products}</td>
+            <td>${order.total.toLocaleString("fa-IR")} تومان</td>
         `;
 
-        ordersList.appendChild(orderElement);
+        ordersList.appendChild(row);
     });
 });
