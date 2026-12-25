@@ -48,59 +48,8 @@
                     
 <div class="cart-content">
 
-    <div class="cart-items">
+    <div class="cart-items" id="cart-items">
 
-        <!-- محصول اول -->
-        <div class="cart-item">
-
-            <div class="cart-item-image">
-                <img src="images/football.jpg" alt="توپ فوتبال">
-            </div>
-
-            <div class="cart-item-info">
-                <h3>توپ فوتبال حرفه‌ای</h3>
-                <p>قیمت واحد: ۱,۵۰۰,۰۰۰ تومان</p>
-
-                <div class="cart-quantity">
-                    <button type="button">-</button>
-                    <span>1</span>
-                    <button type="button">+</button>
-                </div>
-
-                <p>جمع: ۱,۵۰۰,۰۰۰ تومان</p>
-            </div>
-
-            <button type="button" class="remove-btn">
-                حذف محصول
-            </button>
-
-        </div>
-
-        <!-- محصول دوم -->
-        <div class="cart-item">
-
-            <div class="cart-item-image">
-                <img src="images/shoes.jpg" alt="کفش ورزشی">
-            </div>
-
-            <div class="cart-item-info">
-                <h3>کفش ورزشی</h3>
-                <p>قیمت واحد: ۲,۸۰۰,۰۰۰ تومان</p>
-
-                <div class="cart-quantity">
-                    <button type="button">-</button>
-                    <span>1</span>
-                    <button type="button">+</button>
-                </div>
-
-                <p>جمع: ۲,۸۰۰,۰۰۰ تومان</p>
-            </div>
-
-            <button type="button" class="remove-btn">
-                حذف محصول
-            </button>
-
-        </div>
 
         <!-- پیام سبد خرید خالی -->
         <div id="cart-empty">
@@ -111,28 +60,13 @@
 
     </div>
 
-    <div class="cart-summary">
+    <div class="cart-summary" id="cart-summary">
 
         <h2>خلاصه سفارش</h2>
 
         <div class="summary-row">
             <span>جمع محصولات:</span>
-            <span>۴,۳۰۰,۰۰۰ تومان</span>
-        </div>
-
-        <div class="summary-row">
-            <span>هزینه ارسال:</span>
-            <span>۱۰۰,۰۰۰ تومان</span>
-        </div>
-
-        <div class="summary-row">
-            <span>تخفیف:</span>
-            <span>۲۰۰,۰۰۰ تومان</span>
-        </div>
-
-        <div class="summary-row">
-            <span>مبلغ نهایی:</span>
-            <span>۴,۲۰۰,۰۰۰ تومان</span>
+            <span id="cart-total">۰ تومان</span>
         </div>
 
         <a href="payment.html" class="checkout-btn">
@@ -180,6 +114,7 @@
     </footer>
 
     <script src="js/storage.js"></script>
+    <script src="js/cart-page.js"></script>
     <script src="js/menu.js"></script>
     
 
