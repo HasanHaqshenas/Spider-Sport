@@ -10,25 +10,33 @@
 
     <body>
 
-        <header>
-            <div class="container">
+        
+<!-- Header -->
+    <header class="main-header">
+        <div class="container">
 
-                <div class="logo">
-                    <a href="index.html">Spider-Sport</a>
-                </div>
-
-                <nav>
-                    <ul>
-                        <li><a href="index.html">صفحه اصلی</a></li>
-                        <li><a href="products.html">محصولات</a></li>
-                        <li><a href="orders.html">پیگیری سفارش</a></li>
-                        <li><a href="cart.html">سبد خرید</a></li>
-                    </ul>
-                </nav>
-
+            <div class="logo">
+                <h1><a href="index.html">Spider<span>-Sport</span></a></h1>
             </div>
 
-        </header>
+            <button id="menu-toggle" class="menu-toggle"
+                    aria-label="باز و بسته کردن منو"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">صفحه اصلی</a></li>
+                    <li><a href="products.html">محصولات</a></li>
+                    <li><a href="orders.html">پیگیری سفارش‌ها</a></li>
+                    <li><a href="cart.html">سبد خرید</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
 
         <main>
             <section class="cart-section">
@@ -170,6 +178,9 @@
 
         </div>
     </footer>
+
+
+    <script src="js/menu.js"></script>
 
 
     </body>
